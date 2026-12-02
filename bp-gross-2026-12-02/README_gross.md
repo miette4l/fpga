@@ -25,7 +25,7 @@ Both must print `checksum over all shots: 0x6f826d82 ... PASS`.
 2. Vitis: platform from the Run 5 `.xsa`; app with `bp.c bp.h bp_timer.h main_shots.c pcm_data.h` (not `main.c`).
 3. Build at `-O2`; check the build log shows `-march=rv32imafc` (or another with `f`).
 4. Run 1, headline numbers: build as is.
-5. Run 2, breakdown: add `-DBP_PROFILE` (or uncomment the line at the top of `main_shots.c`), rebuild, rerun.
+5. Run 2, breakdown: add `-DBP_PROFILE` (or uncomment `#define BP_PROFILE` in `bp.h`), rebuild, rerun.
 6. Both runs must print `PASS`. Save the full output.
 7. To speed up the JTAG UART output, add `-DBP_PRINT_SHOTS=0` to skip the 300 per-shot lines.
 

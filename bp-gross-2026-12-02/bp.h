@@ -13,6 +13,9 @@
  
 #include <stdint.h>
 #include "pcm_data.h"
+
+/* Uncomment for the profiled build (or pass -DBP_PROFILE to every file). */
+/* #define BP_PROFILE */
  
 /* Scaling factor applied to check-to-bit messages. 1.0f = plain min-sum,
  * which is what the C++ version uses. */

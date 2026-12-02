@@ -10,16 +10,15 @@
  *
  *   MicroBlaze V (Vitis app): add bp.c, bp.h, bp_timer.h, main_shots.c and
  *   pcm_data.h to src. Build once as is (headline numbers), then once with
- *   BP_PROFILE defined (-DBP_PROFILE, or uncomment the line below) for the
- *   breakdown by phase. Both builds must print "checksum ... PASS".
+ *   BP_PROFILE defined for the breakdown by phase: either -DBP_PROFILE for
+ *   the whole app, or uncomment the #define BP_PROFILE line in bp.h (bp.c
+ *   and main_shots.c both need it). Both builds must print "checksum ... PASS".
  *
  * Options (define on the command line or here):
  *   BP_PROFILE        time each phase of every iteration
  *   BP_PRINT_SHOTS=0  skip the per-shot lines (they are slow over JTAG UART)
  *   BP_CNU_REPEATS    repeats of the isolated CNU benchmark (default 20)
  */
-/* #define BP_PROFILE */
-
 #include <stdint.h>
 #include <string.h>
 
